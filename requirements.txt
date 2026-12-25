@@ -1,5 +1,13 @@
 fastapi
 uvicorn
+python-multipart
+flask
 streamlit
 scikit-learn
 pandas
+numpy
+matplotlib
+seaborn
+joblib
+jupyter
+ipykernel
